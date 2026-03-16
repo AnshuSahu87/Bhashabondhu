@@ -1,0 +1,618 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "legal_notice_loan_default_001",
+      "title": "Legal Notice for Non-payment of Loan Installment",
+      "doc_type": "notice",
+      "jurisdiction": "IN",
+      "language": "en",
+      "tags": [
+        "banking",
+        "loan default",
+        "debt recovery",
+        "auto loan",
+        "installment notice",
+        "legal demand"
+      ],
+      "summary": "This document is a formal legal notice sent to a borrower who has defaulted on three consecutive loan installments for a vehicle purchase. It demands payment within a 15-day grace period and warns of potential legal action and property confiscation for non-compliance.",
+      "fieldSchema": [
+        {
+          "name": "sender_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the individual or financial institution sending the notice."
+        },
+        {
+          "name": "sender_address",
+          "type": "string",
+          "required": true,
+          "description": "The registered address of the sender."
+        },
+        {
+          "name": "notice_date",
+          "type": "date",
+          "required": true,
+          "description": "The date on which the notice is being issued."
+        },
+        {
+          "name": "recipient_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the borrower who has defaulted on the loan."
+        },
+        {
+          "name": "recipient_address",
+          "type": "string",
+          "required": true,
+          "description": "The mailing address of the borrower."
+        },
+        {
+          "name": "recipient_contact",
+          "type": "string",
+          "required": false,
+          "description": "The phone number or email of the recipient."
+        },
+        {
+          "name": "loan_account_number",
+          "type": "string",
+          "required": true,
+          "description": "The unique reference number identifying the loan account."
+        },
+        {
+          "name": "asset_description",
+          "type": "string",
+          "required": true,
+          "description": "Description of the asset purchased (e.g., Car, Vehicle model)."
+        },
+        {
+          "name": "loan_inception_date",
+          "type": "date",
+          "required": true,
+          "description": "The month and year the loan was originally taken."
+        },
+        {
+          "name": "missed_installments_count",
+          "type": "number",
+          "required": true,
+          "description": "The number of installments currently overdue."
+        },
+        {
+          "name": "notice_period_days",
+          "type": "number",
+          "required": true,
+          "description": "The number of days provided to the borrower to rectify the default before legal action (e.g., 15 days)."
+        },
+        {
+          "name": "sender_signature_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the authorized signatory sending the notice."
+        }
+      ],
+      "file": "Legal Notice Letter.docx"
+    },
+    {
+      "id": "mnit_letter_of_legal_authority",
+      "title": "Letter of Legal Authority to Collect Documents",
+      "doc_type": "power_of_attorney",
+      "jurisdiction": "IN",
+      "language": "en",
+      "tags": [
+        "authorization",
+        "academic",
+        "document collection",
+        "MNIT",
+        "representative",
+        "university"
+      ],
+      "summary": "A formal authorization letter used by students of MNIT to designate a representative to collect specific academic documents on their behalf. It requires identity verification and specifies the relationship between the student and the authorized person.",
+      "fieldSchema": [
+        {
+          "name": "applicant_name",
+          "type": "string",
+          "required": true,
+          "description": "Full name of the student/applicant"
+        },
+        {
+          "name": "student_id",
+          "type": "string",
+          "required": true,
+          "description": "The unique enrollment or student identification number"
+        },
+        {
+          "name": "authorized_person_name",
+          "type": "string",
+          "required": true,
+          "description": "Full name of the individual authorized to act as a representative"
+        },
+        {
+          "name": "documents_requested",
+          "type": "string",
+          "required": true,
+          "description": "List of specific academic documents to be collected"
+        },
+        {
+          "name": "relationship_to_applicant",
+          "type": "string",
+          "required": true,
+          "description": "The relationship between the applicant and the authorized person (e.g., Father, Sister, Friend)"
+        },
+        {
+          "name": "authorized_person_signature",
+          "type": "string",
+          "required": true,
+          "description": "The specimen signature of the representative for verification"
+        },
+        {
+          "name": "applicant_signature",
+          "type": "string",
+          "required": true,
+          "description": "The signature of the student/applicant authorizing the request"
+        },
+        {
+          "name": "identity_proof_enclosed",
+          "type": "boolean",
+          "required": true,
+          "description": "Confirmation that identity documents for both parties are attached"
+        }
+      ],
+      "file": "Letter of Legal Authority.docx"
+    },
+    {
+      "id": "ma_93a_consumer_demand_letter",
+      "title": "Massachusetts Chapter 93A Consumer Protection Demand Letter",
+      "doc_type": "demand_letter",
+      "jurisdiction": "MA",
+      "language": "en",
+      "tags": [
+        "consumer protection",
+        "demand letter",
+        "Chapter 93A",
+        "unfair practices",
+        "deceptive acts",
+        "Massachusetts General Laws",
+        "litigation notice"
+      ],
+      "summary": "A formal demand letter used in Massachusetts to notify a business of unfair or deceptive trade practices under Chapter 93A. It requests specific relief and provides a 30-day period for a settlement offer before legal action is initiated.",
+      "fieldSchema": [
+        {
+          "name": "sender_name",
+          "type": "string",
+          "required": true,
+          "description": "Full name of the consumer sending the letter"
+        },
+        {
+          "name": "sender_address",
+          "type": "string",
+          "required": true,
+          "description": "Street address, city, state, and zip code of the sender"
+        },
+        {
+          "name": "letter_date",
+          "type": "date",
+          "required": true,
+          "description": "The date the letter is signed and sent"
+        },
+        {
+          "name": "recipient_title",
+          "type": "string",
+          "required": false,
+          "description": "Title of the business contact, e.g., Owner or President"
+        },
+        {
+          "name": "recipient_name",
+          "type": "string",
+          "required": true,
+          "description": "Name of the business representative"
+        },
+        {
+          "name": "business_name",
+          "type": "string",
+          "required": true,
+          "description": "Official name of the business being notified"
+        },
+        {
+          "name": "business_address",
+          "type": "string",
+          "required": true,
+          "description": "Complete street address of the business"
+        },
+        {
+          "name": "incident_date",
+          "type": "date",
+          "required": true,
+          "description": "The date or approximate date the unfair or deceptive act occurred"
+        },
+        {
+          "name": "incident_description",
+          "type": "string",
+          "required": true,
+          "description": "A detailed narrative of the unfair or deceptive events and conduct"
+        },
+        {
+          "name": "statutory_violations",
+          "type": "string",
+          "required": false,
+          "description": "Quotes or citations of specific regulations or laws violated"
+        },
+        {
+          "name": "injury_description",
+          "type": "string",
+          "required": true,
+          "description": "Explanation of the loss of money, property, or injury suffered"
+        },
+        {
+          "name": "damage_amount",
+          "type": "money",
+          "required": true,
+          "description": "The monetary value of the injury or loss sustained"
+        },
+        {
+          "name": "requested_relief",
+          "type": "string",
+          "required": true,
+          "description": "The specific outcome or payment amount sought by the consumer"
+        },
+        {
+          "name": "sender_phone",
+          "type": "string",
+          "required": true,
+          "description": "Contact phone number for the consumer"
+        },
+        {
+          "name": "available_hours",
+          "type": "string",
+          "required": false,
+          "description": "Preferred times for the business to contact the consumer"
+        },
+        {
+          "name": "signature",
+          "type": "string",
+          "required": true,
+          "description": "Signature of the person asserting the claim"
+        }
+      ],
+      "file": "Sample Legal Demand Letter.docx"
+    },
+    {
+      "id": "legal_notice_loan_default_001",
+      "title": "Legal Notice for Non-payment of Loan Installment",
+      "doc_type": "notice",
+      "jurisdiction": "IN",
+      "language": "en",
+      "tags": [
+        "debt recovery",
+        "loan default",
+        "banking",
+        "EMI non-payment",
+        "legal notice",
+        "vehicle loan"
+      ],
+      "summary": "A formal notice sent by a lender to a borrower regarding the default of loan installments. It demands the settlement of outstanding dues within 15 days, failing which legal action and confiscation of mortgaged property may occur.",
+      "fieldSchema": [
+        {
+          "name": "recipient_name",
+          "type": "string",
+          "required": true,
+          "description": "Full name of the borrower/defaulting party"
+        },
+        {
+          "name": "recipient_address",
+          "type": "string",
+          "required": true,
+          "description": "Full postal address of the borrower"
+        },
+        {
+          "name": "notice_date",
+          "type": "date",
+          "required": true,
+          "description": "The date on which the notice is issued"
+        },
+        {
+          "name": "loan_account_number",
+          "type": "string",
+          "required": true,
+          "description": "The unique identification number of the loan account"
+        },
+        {
+          "name": "loan_purpose",
+          "type": "string",
+          "required": false,
+          "description": "The reason the loan was taken, e.g., Purchase of Car"
+        },
+        {
+          "name": "loan_commencement_date",
+          "type": "string",
+          "required": false,
+          "description": "The month and year when the loan was initiated"
+        },
+        {
+          "name": "missed_installments_count",
+          "type": "number",
+          "required": true,
+          "description": "Number of installments currently overdue"
+        },
+        {
+          "name": "grace_period_days",
+          "type": "number",
+          "required": true,
+          "description": "The number of days provided to settle the dues before legal action is initiated (e.g., 15 days)"
+        },
+        {
+          "name": "sender_name",
+          "type": "string",
+          "required": true,
+          "description": "Name of the person or authorized officer issuing the notice"
+        },
+        {
+          "name": "sender_address",
+          "type": "string",
+          "required": true,
+          "description": "Full address of the lender or the law firm issuing the notice"
+        }
+      ],
+      "file": "New Rental Agreement.docx"
+    },
+    {
+      "id": "notice_non_payment_loan_001",
+      "title": "Legal Notice for Non-payment of Loan Installment",
+      "doc_type": "notice",
+      "jurisdiction": "IN",
+      "language": "en",
+      "tags": [
+        "debt recovery",
+        "loan default",
+        "legal notice",
+        "banking",
+        "finance",
+        "vehicle loan",
+        "repayment demand"
+      ],
+      "summary": "This document is a formal legal notice issued to a borrower who has defaulted on loan installments. It details the account information, the number of missed payments, and sets a 15-day ultimatum for repayment before legal action and asset confiscation occur.",
+      "fieldSchema": [
+        {
+          "name": "recipient_name",
+          "type": "string",
+          "required": true,
+          "description": "The full name of the borrower/debtor."
+        },
+        {
+          "name": "recipient_address",
+          "type": "string",
+          "required": true,
+          "description": "The physical address of the borrower."
+        },
+        {
+          "name": "notice_date",
+          "type": "date",
+          "required": true,
+          "description": "The date the notice is formally issued."
+        },
+        {
+          "name": "loan_account_no",
+          "type": "string",
+          "required": true,
+          "description": "The unique reference number of the loan account."
+        },
+        {
+          "name": "asset_description",
+          "type": "string",
+          "required": true,
+          "description": "The description of the property or vehicle purchased using the loan."
+        },
+        {
+          "name": "loan_start_date",
+          "type": "date",
+          "required": true,
+          "description": "The month and year when the loan was initially taken."
+        },
+        {
+          "name": "missed_installments_count",
+          "type": "number",
+          "required": true,
+          "description": "The number of consecutive installments that remain unpaid."
+        },
+        {
+          "name": "compliance_deadline_days",
+          "type": "number",
+          "required": true,
+          "description": "The number of days provided to the borrower to clear dues (e.g., 15 days)."
+        },
+        {
+          "name": "sender_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the sender, typically the lender or their legal representative."
+        },
+        {
+          "name": "sender_address",
+          "type": "string",
+          "required": true,
+          "description": "The office or contact address of the sender."
+        }
+      ],
+      "file": "Service Agreement.docx"
+    },
+    {
+      "id": "breach-of-business-contract-legal-letter-template-example",
+      "title": "Notice of Breach of Employment Contract",
+      "doc_type": "notice",
+      "jurisdiction": "CA",
+      "language": "en",
+      "tags": [
+        "employment",
+        "breach of contract",
+        "disciplinary action",
+        "community service",
+        "legal notice"
+      ],
+      "summary": "This document is a formal notification to an employee regarding a breach of their employment contract terms, specifically related to community service obligations. It outlines the specific performance failure and requests a mandatory meeting to discuss the violation and potential disciplinary consequences.",
+      "fieldSchema": [
+        {
+          "name": "sender_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the individual or company official sending the letter."
+        },
+        {
+          "name": "sender_address",
+          "type": "string",
+          "required": true,
+          "description": "The mailing address of the sender."
+        },
+        {
+          "name": "recipient_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the employee or party who is in breach of the contract."
+        },
+        {
+          "name": "recipient_address",
+          "type": "string",
+          "required": true,
+          "description": "The mailing address of the recipient."
+        },
+        {
+          "name": "letter_date",
+          "type": "date",
+          "required": true,
+          "description": "The date the letter is issued."
+        },
+        {
+          "name": "contract_signing_date",
+          "type": "date",
+          "required": true,
+          "description": "The date the original employment contract was signed."
+        },
+        {
+          "name": "breach_deadline_date",
+          "type": "date",
+          "required": true,
+          "description": "The date by which the contractual obligation was supposed to have been met."
+        },
+        {
+          "name": "requirement_description",
+          "type": "string",
+          "required": true,
+          "description": "Description of the specific contractual duty that was not fulfilled."
+        },
+        {
+          "name": "actual_performance_count",
+          "type": "number",
+          "required": true,
+          "description": "The number of times the duty was actually performed (e.g., number of events attended)."
+        },
+        {
+          "name": "proposed_meeting_date",
+          "type": "date",
+          "required": false,
+          "description": "The date suggested for a meeting to discuss the breach."
+        },
+        {
+          "name": "meeting_location",
+          "type": "string",
+          "required": false,
+          "description": "The address or office where the meeting will take place."
+        },
+        {
+          "name": "final_meeting_deadline",
+          "type": "date",
+          "required": true,
+          "description": "The absolute deadline to hold a meeting before further disciplinary action is taken."
+        },
+        {
+          "name": "contact_phone",
+          "type": "string",
+          "required": true,
+          "description": "The phone number the recipient should call to confirm or reschedule."
+        },
+        {
+          "name": "authorizing_signature_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the person signing the document."
+        }
+      ],
+      "file": "Breach of business legal contract letter template.docx"
+    },
+    {
+      "id": "hardship_notice_loan_variation",
+      "title": "Hardship Notice for Loan Contract Variation",
+      "doc_type": "notice",
+      "jurisdiction": "IN",
+      "language": "en",
+      "tags": [
+        "debt management",
+        "financial hardship",
+        "loan modification",
+        "repayment plan",
+        "consumer credit"
+      ],
+      "summary": "A formal letter used by borrowers to request a temporary variation of loan contract terms due to financial hardship. It allows the user to propose reduced payments, payment holidays, or term extensions to manage debt during difficult periods.",
+      "fieldSchema": [
+        {
+          "name": "recipient_manager_name",
+          "type": "string",
+          "required": true,
+          "description": "The name of the manager or department at the financial institution."
+        },
+        {
+          "name": "loan_account_number",
+          "type": "string",
+          "required": true,
+          "description": "The unique account number associated with the loan contract."
+        },
+        {
+          "name": "reduced_repayment_amount",
+          "type": "money",
+          "required": false,
+          "description": "The proposed lower amount to be paid during the hardship period."
+        },
+        {
+          "name": "repayment_frequency",
+          "type": "string",
+          "required": false,
+          "description": "The frequency of the reduced payments, e.g., monthly or fortnightly."
+        },
+        {
+          "name": "hardship_duration_months",
+          "type": "number",
+          "required": false,
+          "description": "The number of months for which the variation or payment holiday is requested."
+        },
+        {
+          "name": "hardship_cause_details",
+          "type": "string",
+          "required": true,
+          "description": "Brief details regarding the cause of hardship, such as illness or unemployment."
+        },
+        {
+          "name": "reason_for_repayment_ability",
+          "type": "string",
+          "required": true,
+          "description": "Explanation of why the borrower expects to be able to resume payments later."
+        },
+        {
+          "name": "borrower_name",
+          "type": "string",
+          "required": true,
+          "description": "Full name of the borrower(s) submitting the request."
+        },
+        {
+          "name": "borrower_address",
+          "type": "string",
+          "required": true,
+          "description": "The mailing address of the borrower."
+        },
+        {
+          "name": "date_of_letter",
+          "type": "date",
+          "required": true,
+          "description": "The date the notice is sent to the lender."
+        }
+      ],
+      "file": "Official Legal Letter.docx"
+    }
+  ]
+}
