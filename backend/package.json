@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@xenova/transformers": "^2.17.2",
+    "chokidar": "^4.0.3",
+    "docxtemplater": "^3.45.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "mammoth": "^1.12.0",
+    "pizzip": "^3.1.5",
+    "puppeteer": "^24.39.1",
+    "redis": "^5.11.0"
+  }
+}
