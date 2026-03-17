@@ -692,9 +692,8 @@ app.post("/new-endpoint", limiter, async (req, res) => {
 9. Webhook support for asynchronous processing
 10. GraphQL API alternative
 
-## Support & Contact
-
-For detailed technical discussions, refer to inline code comments using Kolkata Bengali style language conventions that provide context-specific implementation details.
+## Support and contact
+DM me bruhh!
 
 ## License
 
